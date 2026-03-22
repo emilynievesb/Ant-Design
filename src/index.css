@@ -1,0 +1,296 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  background-color: #f0f2f5;
+}
+
+.app-layout {
+  min-height: 100vh;
+}
+
+/* Sidebar */
+.ant-layout-sider {
+  background: #fff !important;
+}
+
+.sidebar-logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 16px 24px;
+  background: #001529;
+  cursor: pointer;
+}
+
+.sidebar-logo-text {
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* Header */
+.app-header {
+  background: #001529 !important;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding: 0 24px !important;
+  gap: 16px;
+}
+
+.header-icon {
+  color: rgba(255,255,255,0.65);
+  font-size: 16px;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.header-icon:hover {
+  color: #fff;
+}
+
+.header-avatar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.header-username {
+  color: rgba(255,255,255,0.85);
+  font-size: 14px;
+}
+
+/* Content */
+.main-content {
+  padding: 24px;
+  overflow-y: auto;
+}
+
+/* Stat Cards */
+.stat-card {
+  background: #fff;
+  border-radius: 4px;
+  padding: 20px 24px 8px;
+  position: relative;
+  overflow: hidden;
+}
+
+.stat-card-title {
+  font-size: 14px;
+  color: rgba(0,0,0,0.45);
+  margin-bottom: 4px;
+}
+
+.stat-card-value {
+  font-size: 30px;
+  color: rgba(0,0,0,0.85);
+  font-weight: 500;
+  margin-bottom: 4px;
+}
+
+.stat-card-footer {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border-top: 1px solid #f0f0f0;
+  padding-top: 9px;
+  margin-top: 8px;
+  font-size: 12px;
+  color: rgba(0,0,0,0.45);
+}
+
+.stat-card-chart {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+}
+
+/* Trend indicators */
+.trend-up {
+  color: #f5222d;
+}
+
+.trend-down {
+  color: #52c41a;
+}
+
+.trend-item {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+/* Section card */
+.section-card {
+  background: #fff;
+  border-radius: 4px;
+  padding: 20px 24px;
+  margin-bottom: 24px;
+}
+
+.section-title {
+  font-size: 16px;
+  font-weight: 500;
+  color: rgba(0,0,0,0.85);
+  margin-bottom: 16px;
+}
+
+/* Sales ranking */
+.ranking-list {
+  list-style: none;
+  padding: 0;
+}
+
+.ranking-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.ranking-item:last-child {
+  border-bottom: none;
+}
+
+.ranking-badge {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  font-weight: 600;
+  color: #fff;
+  flex-shrink: 0;
+}
+
+.ranking-badge.top { background: #314659; }
+.ranking-badge.normal { background: #c0c4cc; }
+
+.ranking-name {
+  flex: 1;
+  font-size: 14px;
+  color: rgba(0,0,0,0.65);
+}
+
+.ranking-value {
+  font-size: 14px;
+  color: rgba(0,0,0,0.85);
+}
+
+/* Store conversion row */
+.store-conversion-row {
+  display: flex;
+  overflow-x: auto;
+  gap: 0;
+  border-bottom: 2px solid #1677ff;
+  margin-bottom: 24px;
+}
+
+.store-item {
+  flex: 1;
+  min-width: 120px;
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  border-right: 1px solid #f0f0f0;
+}
+
+.store-item:last-child {
+  border-right: none;
+}
+
+.store-item.active {
+  border-bottom: 2px solid #1677ff;
+  margin-bottom: -2px;
+}
+
+.store-item-info {
+  flex: 1;
+}
+
+.store-label {
+  font-size: 12px;
+  color: rgba(0,0,0,0.45);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.store-value {
+  font-size: 20px;
+  font-weight: 500;
+  color: rgba(0,0,0,0.85);
+}
+
+/* Tabs filter */
+.filter-group {
+  display: flex;
+  gap: 4px;
+}
+
+.filter-btn {
+  padding: 2px 8px;
+  font-size: 12px;
+  border-radius: 2px;
+  cursor: pointer;
+  border: 1px solid transparent;
+  color: rgba(0,0,0,0.45);
+  background: transparent;
+}
+
+.filter-btn.active {
+  color: #1677ff;
+  border-color: #1677ff;
+}
+
+/* Proportion card */
+.proportion-legend {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  justify-content: center;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+}
+
+.legend-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.legend-name {
+  flex: 1;
+  color: rgba(0,0,0,0.65);
+}
+
+.legend-percent {
+  color: rgba(0,0,0,0.45);
+  width: 52px;
+  text-align: right;
+}
+
+.legend-value {
+  color: rgba(0,0,0,0.85);
+  font-weight: 500;
+  width: 60px;
+  text-align: right;
+}
